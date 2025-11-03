@@ -1,0 +1,59 @@
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: #e9f0ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+.card {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    width: 360px;
+  }
+
+.card img {
+    width: 360px;
+    object-fit: cover;
+  }
+
+.card-content {
+    padding: 15px 20px;
+  }
+
+.card-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #111;
+  }
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+  }
+  .author {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .like {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #555;
+    font-size: 14px;
+  }
+
+  .author img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+  }
+
+  .author-name {
+    font-size: 14px;
+    color: #333;
+  }

@@ -1,0 +1,33 @@
+.body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, 50%);
+    border-radius: 12px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    width: 360px;
+    padding: 20px;
+    margin: auto;
+}
+
+span {
+    font-weight: bold;
+}
+
+.content{
+    margin: 20px;
+}
+
+i{
+    stroke: 2px;
+    color: black;
+    width: 20px;
+}
+.logo-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
